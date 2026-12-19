@@ -26,7 +26,7 @@ Report problems in [Issues](https://github.com/imantaheri97/fit-to-upload/issues
 
 Processing is local. Hosted copies request static application assets from the host. The app does not upload or persist your files. Save a copy using Download. Structural PDF processing may retain metadata and attachments. Image metadata removal does not apply to PDFs.
 
-See OFL.txt for Vazirmatn and THIRD-PARTY.txt for bundled dependencies.
+The project code is licensed under the [MIT License](LICENSE). [Vazirmatn](OFL.txt) and [bundled dependencies](THIRD-PARTY.txt) retain their respective licenses.
 
 ## Preview
 
