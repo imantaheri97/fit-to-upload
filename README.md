@@ -1,5 +1,7 @@
 # Fit to Upload
 
+**[Open Fit to Upload online](https://imantaheri97.github.io/fit-to-upload/)**
+
 Prepare photos and PDFs for sites with strict upload limits. Files stay on your device. No account, server or installation required.
 
 [Download beta ZIP](https://github.com/imantaheri97/fit-to-upload/archive/refs/tags/v0.6.0-beta.1.zip) · [Release notes](https://github.com/imantaheri97/fit-to-upload/releases/tag/v0.6.0-beta.1) · [نسخهٔ فارسی](https://github.com/imantaheri97/ja-bede)
