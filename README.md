@@ -2,15 +2,21 @@
 
 **[Open Fit to Upload online](https://imantaheri97.github.io/fit-to-upload/)**
 
-Prepare photos and PDFs for sites with strict upload limits. Files stay on your device. No account, server or installation required.
+Prepare up to 20 photos with shared settings and download them individually or as a ZIP. Compress PDFs, combine scans and prepare ID photos for upload. Everything runs in your browser without an account.
 
-[Download beta ZIP](https://github.com/imantaheri97/fit-to-upload/releases/download/v0.6.0-beta.2/fit-to-upload-en.zip) · [Release notes](https://github.com/imantaheri97/fit-to-upload/releases/tag/v0.6.0-beta.2) · [نسخهٔ فارسی](https://github.com/imantaheri97/ja-bede)
+[Download beta ZIP](https://github.com/imantaheri97/fit-to-upload/releases/download/v0.7.0-beta.1/fit-to-upload-en.zip) · [Release notes](https://github.com/imantaheri97/fit-to-upload/releases/tag/v0.7.0-beta.1) · [نسخهٔ فارسی](https://github.com/imantaheri97/ja-bede)
 
 ## Run offline
 
 Extract the entire ZIP and open `index.html` in a current browser. Keep the bundled fonts and scripts together. For example, if a form accepts photos up to 200 KB, drop a photo, choose **200 KB**, select **Prepare photo** and check the final dimensions and byte count before downloading.
 
 Report problems in [Issues](https://github.com/imantaheri97/fit-to-upload/issues) with your browser version, file type, target size and steps to reproduce. Issues are public. Please use synthetic examples and keep personal documents private.
+
+## New in v0.7.0-beta.1 — Batch photo processing
+
+In **Photo** or **ID & documents**, select or drop up to 20 photos totalling 30 MB. Choose **Add photos** to extend your selection. Set the shared options and choose **Prepare all photos**. With a 200 KB limit, each output will be at most 200,000 bytes. The ZIP can be larger.
+
+Review the before and after previews, especially crop, blackout and watermark positions on each document. Download individually or as a ZIP. Failed files show a message in the list and are excluded from the archive. Run preparation again after changing the settings or file list.
 
 ## Five tools
 
